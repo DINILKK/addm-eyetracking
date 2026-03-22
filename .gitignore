@@ -1,0 +1,3 @@
+echo *.csv > .gitignore
+echo *.RData >> .gitignore
+echo __pycache__/ >> .gitignore
